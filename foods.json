@@ -26018,5 +26018,65 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "strawberries_n_cream_mwxuxuuw"
+  },
+  {
+    "name": "Cinnamon Toast",
+    "nameEs": "Cinnamon Toast",
+    "brand": "Ryse",
+    "barcode": "854050008420",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Protein",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/cinnamon_toast_mx0w1hz9.jpg?v=mx0w1j0x",
+    "servingG": 36,
+    "servingLabel": "1 Scoop · 36 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Scoop",
+        "grams": 36
+      }
+    ],
+    "calories": 140,
+    "protein": 25,
+    "fat": 2.5,
+    "carbs": 4,
+    "fiber": 1,
+    "netCarbs": 3,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 2,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 1,
+    "sugarsAdded": 0,
+    "minerals": {
+      "calcium": 120,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0.2,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 150,
+      "selenium": 0,
+      "sodium": 230,
+      "zinc": 0
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 45,
+      "choline": 0,
+      "water": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "cinnamon_toast_mx0w1hz9"
   }
 ]
