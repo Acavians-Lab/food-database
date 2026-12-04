@@ -26078,5 +26078,58 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "cinnamon_toast_mx0w1hz9"
+  },
+  {
+    "name": "Lactose-Free Drinkable Greek Yogurt with Strawberry Low Fat Reduced Sugar",
+    "nameEs": "Yoghurt Griego Bebible Deslactosado Con Fresa Bajo En Grasa Reducido En Azúcar",
+    "brand": "Lala",
+    "barcode": "7501020572414",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Protein",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/lactose_free_drinkable_greek_yogurt_with_strawberry_low_fat_reduced_sugar_mx970gh4.jpg?v=mx970hmc",
+    "servingG": 220,
+    "servingLabel": "1 Bottle ( Botella ) · 220 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Bottle ( Botella )",
+        "grams": 220
+      }
+    ],
+    "calories": 164,
+    "protein": 12.4,
+    "fat": 3.3,
+    "carbs": 21.2,
+    "fiber": 0.2,
+    "netCarbs": 21,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 2.1,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 13.8,
+    "sugarsAdded": 0,
+    "minerals": {
+      "calcium": 0,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 0,
+      "selenium": 0,
+      "sodium": 147,
+      "zinc": 0
+    },
+    "submittedBy": "madrizdeanna@gmail.com",
+    "id": "lactose_free_drinkable_greek_yogurt_with_strawberry_low_fat_reduced_sugar_mx970gh4"
   }
 ]
