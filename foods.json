@@ -23250,6 +23250,9 @@
     "imageUrl": "https://www.themealdb.com/images/ingredients/Vodka.png"
   },
   {
+    "id": "55",
+    "submittedBy": "alejandroupmh@gmail.com",
+    "searchName": "Kraft American Cheese",
     "name": "American Cheese",
     "nameEs": "Queso Americano",
     "brand": "Kraft",
@@ -23257,6 +23260,7 @@
     "public": true,
     "emoji": "🧀",
     "category": "Fat",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/55.jpg?v=mx981erm",
     "servingG": 21,
     "servingLabel": "1 Slice · 21 g",
     "servings": [
@@ -23290,6 +23294,7 @@
       "b3": 0,
       "b5": 0,
       "b6": 0,
+      "b7": 0,
       "b12": 0,
       "folate": 0,
       "a": 0,
@@ -23308,7 +23313,9 @@
       "potassium": 0,
       "selenium": 0,
       "sodium": 230,
-      "zinc": 0
+      "zinc": 0,
+      "chromium": 0,
+      "iodine": 0
     },
     "other": {
       "alcohol": 0,
@@ -23316,10 +23323,7 @@
       "cholesterol": 15,
       "choline": 0,
       "water": 0
-    },
-    "id": 55,
-    "submittedBy": "alejandroupmh@gmail.com",
-    "searchName": "Kraft American Cheese"
+    }
   },
   {
     "id": "56",
