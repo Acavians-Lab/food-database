@@ -22393,6 +22393,9 @@
     "searchName": "B&G Foods Cream of Rice"
   },
   {
+    "id": "30",
+    "submittedBy": "alejandroupmh@gmail.com",
+    "searchName": "Gerber Rice Cereal",
     "name": "Rice Cereal",
     "nameEs": "Cereal de Arroz",
     "brand": "Gerber",
@@ -22400,6 +22403,7 @@
     "public": true,
     "emoji": "🍚",
     "category": null,
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/30.jpg?v=mxcvy3ro",
     "servingG": 15,
     "servingLabel": "1.4 Cup · 15 g",
     "servings": [
@@ -22433,6 +22437,7 @@
       "b3": 1,
       "b5": 0,
       "b6": 0.075,
+      "b7": 0,
       "b12": 0.125,
       "folate": 12,
       "a": 0,
@@ -22451,11 +22456,10 @@
       "potassium": 45,
       "selenium": 0,
       "sodium": 0,
-      "zinc": 1
-    },
-    "id": "30",
-    "submittedBy": "alejandroupmh@gmail.com",
-    "searchName": "Gerber Rice Cereal"
+      "zinc": 1,
+      "chromium": 0,
+      "iodine": 0
+    }
   },
   {
     "id": "31",
