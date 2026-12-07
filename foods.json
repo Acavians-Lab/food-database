@@ -6266,27 +6266,6 @@
     "submittedBy": null
   },
   {
-    "id": "daikon",
-    "searchName": "Daikon",
-    "name": "Daikon",
-    "nameEs": "Rábano Daikon",
-    "brand": "",
-    "barcode": "",
-    "emoji": "🥕",
-    "category": "Veggies",
-    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/daikon.jpg?v=mxdhztap",
-    "servingG": 100,
-    "servingLabel": "100 g",
-    "servings": null,
-    "calories": 12,
-    "protein": 1,
-    "fat": 0,
-    "carbs": 2,
-    "fiber": 0,
-    "netCarbs": 2,
-    "submittedBy": null
-  },
-  {
     "id": "eggplant",
     "name": "Eggplant",
     "nameEs": "Berenjena",
