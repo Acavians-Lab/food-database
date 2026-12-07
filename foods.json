@@ -7708,6 +7708,9 @@
     "imageUrl": "https://www.themealdb.com/images/ingredients/Baking%20Powder.png"
   },
   {
+    "id": "bananas",
+    "submittedBy": null,
+    "searchName": "Bananas",
     "name": "Bananas",
     "nameEs": "Plátanos",
     "brand": "",
@@ -7715,6 +7718,7 @@
     "public": true,
     "emoji": "🍌",
     "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/bananas.jpg?v=mxcvk0cc",
     "servingG": 118,
     "servingLabel": "1 Medium · 118 g",
     "servings": [
@@ -7768,6 +7772,7 @@
       "b3": 0.8,
       "b5": 0.4,
       "b6": 0.2,
+      "b7": 0,
       "b12": 0,
       "folate": 16.5,
       "a": 1.1,
@@ -7786,7 +7791,9 @@
       "potassium": 384.7,
       "selenium": 1.2,
       "sodium": 1.2,
-      "zinc": 0.2
+      "zinc": 0.2,
+      "chromium": 0,
+      "iodine": 0
     },
     "other": {
       "alcohol": 0,
@@ -7794,11 +7801,7 @@
       "cholesterol": 0,
       "choline": 11.6,
       "water": 88.9
-    },
-    "id": "bananas",
-    "submittedBy": null,
-    "searchName": "Bananas",
-    "imageUrl": "https://www.themealdb.com/images/ingredients/Banana.png"
+    }
   },
   {
     "id": "barley",
