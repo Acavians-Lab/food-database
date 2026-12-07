@@ -21962,13 +21962,18 @@
     "searchName": "Integrity Farms Organic California Blend"
   },
   {
-    "name": "Daikon (Raw)",
-    "nameEs": "Rábano Daikon (Crudo)",
+    "submittedBy": "teamacavian@gmail.com",
+    "id": "daikon_raw_muehkh93",
+    "legacyName": "Daikon ( Raw )",
+    "searchName": "Daikon",
+    "name": "Daikon",
+    "nameEs": "Rábano Daikon",
     "brand": "",
     "barcode": "",
     "public": true,
     "emoji": "🍠",
     "category": "Veggies",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/daikon_raw_muehkh93.jpg?v=mxdi117w",
     "servingG": 338,
     "servingLabel": "1 Piece · 338 g",
     "servings": [
@@ -22002,6 +22007,7 @@
       "b3": 0.7,
       "b5": 0.5,
       "b6": 0.2,
+      "b7": 0,
       "b12": 0,
       "folate": 94.6,
       "a": 0,
@@ -22020,7 +22026,9 @@
       "potassium": 767.3,
       "selenium": 2.4,
       "sodium": 71,
-      "zinc": 0.5
+      "zinc": 0.5,
+      "chromium": 0,
+      "iodine": 0
     },
     "other": {
       "alcohol": 0,
@@ -22028,12 +22036,7 @@
       "cholesterol": 0,
       "choline": 24.7,
       "water": 319.8
-    },
-    "submittedBy": "teamacavian@gmail.com",
-    "id": "daikon_raw_muehkh93",
-    "legacyName": "Daikon ( Raw )",
-    "searchName": "Daikon",
-    "imageUrl": "https://www.themealdb.com/images/ingredients/Daikon.png"
+    }
   },
   {
     "name": "Flour Tortilla ( Burrito )",
