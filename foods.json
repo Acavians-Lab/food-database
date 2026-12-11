@@ -19360,32 +19360,6 @@
     "searchName": "In-N-Out Unsweetened Iced Tea"
   },
   {
-    "id": "ino_milk",
-    "name": "Milk",
-    "nameEs": "Leche",
-    "category": "Other",
-    "emoji": "🥛",
-    "servingLabel": "10 fl oz",
-    "servingG": 284,
-    "calories": 160,
-    "protein": 10,
-    "carbs": 16,
-    "fat": 7,
-    "fiber": 0,
-    "satFat": 4,
-    "transFat": 0,
-    "sugars": 16,
-    "minerals": {
-      "sodium": 160
-    },
-    "other": {
-      "cholesterol": 25
-    },
-    "legacyName": "Milk By In-N-Out",
-    "brand": "In-N-Out",
-    "searchName": "In-N-Out Milk"
-  },
-  {
     "id": "ino_hot_cocoa",
     "name": "Hot Cocoa",
     "nameEs": "Chocolate Caliente",
