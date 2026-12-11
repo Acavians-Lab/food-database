@@ -26405,5 +26405,80 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "cookies_cr_me_cheerios_protein_mxia84f7"
+  },
+  {
+    "name": "Fat Free Cottage Cheese",
+    "nameEs": "Queso Cottage Sin Grasa",
+    "brand": "Lucerne Dairy Farms",
+    "barcode": "021130073382",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Protein",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/fat_free_cottage_cheese_mxieqlbx.jpg?v=mxieqmob",
+    "servingG": 113,
+    "servingLabel": "0.5 Cup · 113 g",
+    "servings": [
+      {
+        "qty": 0.5,
+        "unitLabel": "Cup",
+        "grams": 113
+      }
+    ],
+    "calories": 80,
+    "protein": 12,
+    "fat": 0,
+    "carbs": 6,
+    "fiber": 0,
+    "netCarbs": 6,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 5,
+    "sugarsAdded": 0,
+    "vitamins": {
+      "b1": 0,
+      "b2": 0,
+      "b3": 0,
+      "b5": 0,
+      "b6": 0,
+      "b7": 0,
+      "b12": 0,
+      "folate": 0,
+      "a": 37,
+      "c": 0,
+      "d": 0,
+      "e": 0,
+      "k": 0
+    },
+    "minerals": {
+      "calcium": 120,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 190,
+      "selenium": 0,
+      "sodium": 420,
+      "zinc": 0
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 5,
+      "choline": 0,
+      "water": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "fat_free_cottage_cheese_mxieqlbx"
   }
 ]
