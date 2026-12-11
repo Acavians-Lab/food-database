@@ -26363,5 +26363,73 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "waffles_mxayslhq"
+  },
+  {
+    "name": "Cookies & Crème Cheerios Protein",
+    "nameEs": "Cheerios Proteína sabor Galletas y Crema",
+    "brand": "General Mills",
+    "barcode": "016000229976",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/cookies_cr_me_cheerios_protein_mxia84f7.jpg?v=mxia85zh",
+    "servingG": 37,
+    "servingLabel": "1 Cup · 37 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Cup",
+        "grams": 37
+      }
+    ],
+    "calories": 150,
+    "protein": 8,
+    "fat": 2.5,
+    "carbs": 24,
+    "fiber": 2,
+    "netCarbs": 22,
+    "mono": 1,
+    "poly": 0.5,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 11,
+    "sugarsAdded": 11,
+    "vitamins": {
+      "b1": 0.24,
+      "b2": 0.13,
+      "b3": 1.6,
+      "b5": 0,
+      "b6": 0.34,
+      "b7": 0,
+      "b12": 0.48,
+      "folate": 80,
+      "a": 90,
+      "c": 9,
+      "d": 4,
+      "e": 0,
+      "k": 0
+    },
+    "minerals": {
+      "calcium": 130,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 3.6,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 120,
+      "selenium": 0,
+      "sodium": 210,
+      "zinc": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "cookies_cr_me_cheerios_protein_mxia84f7"
   }
 ]
