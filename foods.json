@@ -21028,6 +21028,9 @@
     "searchName": "Kinder's BBQ Sauce Bourbon Apple"
   },
   {
+    "id": "39",
+    "submittedBy": "alejandroupmh@gmail.com",
+    "searchName": "Rosarita Traditional Refried Beans",
     "name": "Traditional Refried Beans ( No Fat )",
     "nameEs": "Frijoles Refritos Tradicionales ( sin Grasa )",
     "brand": "Rosarita",
@@ -21035,6 +21038,7 @@
     "public": true,
     "emoji": "🫘",
     "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/39.jpg?v=mxl66tdu",
     "servingG": 128,
     "servingLabel": "0.5 Cup · 128 g",
     "servings": [
@@ -21072,11 +21076,10 @@
       "potassium": 560,
       "selenium": 0,
       "sodium": 470,
-      "zinc": 0
-    },
-    "id": 39,
-    "submittedBy": "alejandroupmh@gmail.com",
-    "searchName": "Rosarita Traditional Refried Beans"
+      "zinc": 0,
+      "chromium": 0,
+      "iodine": 0
+    }
   },
   {
     "name": "Queso Fresco",
