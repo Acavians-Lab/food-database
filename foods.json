@@ -26842,5 +26842,46 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "oaxaca_cheese_mxl4r2uz"
+  },
+  {
+    "name": "Sliced Jalapeno Peppers",
+    "nameEs": "Chiles Jalapeños en Rajas",
+    "brand": "La Costeña",
+    "barcode": "07639700212",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Veggies",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/sliced_jalapeno_peppers_mxl6fg35.jpg?v=mxl6fhaz",
+    "servingG": 40,
+    "servingLabel": "0.25 Cup · 40 g",
+    "servings": [
+      {
+        "qty": 0.25,
+        "unitLabel": "Cup",
+        "grams": 40
+      }
+    ],
+    "calories": 10,
+    "protein": 1,
+    "fat": 0,
+    "carbs": 2,
+    "fiber": 2,
+    "netCarbs": 0,
+    "minerals": {
+      "calcium": 9.4,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0.4,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 60.6,
+      "selenium": 0,
+      "sodium": 470,
+      "zinc": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "sliced_jalapeno_peppers_mxl6fg35"
   }
 ]
