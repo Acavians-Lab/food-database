@@ -27252,5 +27252,93 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "peanut_butter_pumpkins_mxons1gb"
+  },
+  {
+    "name": "Steamed Layer Cake",
+    "nameEs": "Pastel de Capas al Vapor",
+    "brand": "",
+    "barcode": "",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/steamed_layer_cake_mxp78k3c.jpg?v=mxp78lh4",
+    "servingG": 80,
+    "servingLabel": "1 Slice · 80 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Slice",
+        "grams": 80
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Bite-Sized Piece (1.5\" x 1.5\" x 1\")",
+        "grams": 50
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Thick Rectangular Bar (2.5\" x 1\" x 1.5\")",
+        "grams": 70
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Standard Rectangular Bar (2.75\" x 1\" x 1.5\")",
+        "grams": 80
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Large Bakery Wedge (2.5\" x 2\" x 1.25\")",
+        "grams": 100
+      }
+    ],
+    "calories": 208,
+    "protein": 1.9,
+    "fat": 6.7,
+    "carbs": 35.2,
+    "fiber": 0.9,
+    "netCarbs": 34.3,
+    "mono": 0.4,
+    "poly": 0.2,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 5.7,
+    "transFat": 0,
+    "starch": 15.6,
+    "sugars": 18.7,
+    "sugarsAdded": 18.7,
+    "vitamins": {
+      "b1": 0.02,
+      "b2": 0.01,
+      "b3": 0.25,
+      "b5": 0,
+      "b6": 0.03,
+      "b7": 0,
+      "b12": 0,
+      "folate": 18,
+      "a": 0,
+      "c": 0.4,
+      "d": 0,
+      "e": 0.1,
+      "k": 0
+    },
+    "minerals": {
+      "calcium": 8,
+      "chromium": 0,
+      "copper": 0.08,
+      "iodine": 0,
+      "iron": 0.7,
+      "magnesium": 15,
+      "manganese": 0.2,
+      "phosphorus": 35,
+      "potassium": 85,
+      "selenium": 0,
+      "sodium": 80,
+      "zinc": 0.3
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "steamed_layer_cake_mxp78k3c"
   }
 ]
