@@ -27071,9 +27071,11 @@
     "id": "triple_chip_crispy_mxmc215b"
   },
   {
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "juice_force_ipa_mxo51yuw",
     "name": "Juice Force IPA",
     "nameEs": "Juice Force IPA",
-    "brand": "New Belgium - Voodoo Ranger",
+    "brand": "New Belgium",
     "barcode": "754527011710",
     "public": true,
     "emoji": "🍽️",
@@ -27136,9 +27138,7 @@
       "cholesterol": 0,
       "choline": 0,
       "water": 0
-    },
-    "submittedBy": "alejandroupmh@gmail.com",
-    "id": "juice_force_ipa_mxo51yuw"
+    }
   },
   {
     "name": "Lychee Soju",
