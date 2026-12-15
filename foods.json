@@ -23192,6 +23192,9 @@
     "searchName": "Minute Maid Pink Lemonade"
   },
   {
+    "id": "47",
+    "submittedBy": "alejandroupmh@gmail.com",
+    "searchName": "Butterfly Korean Bbq Sauce",
     "name": "Korean Bbq Sauce ( Bulgogi )",
     "nameEs": "Salsa BBQ Coreana ( Bulgogi )",
     "brand": "Butterfly",
@@ -23199,6 +23202,7 @@
     "public": true,
     "emoji": "🧂",
     "category": "Condiments, Seasonings & Spices",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/47.jpg?v=mxo4q0ft",
     "servingG": 30,
     "servingLabel": "30 g",
     "servings": null,
@@ -23230,11 +23234,10 @@
       "potassium": 50,
       "selenium": 0,
       "sodium": 610,
-      "zinc": 0
-    },
-    "id": 47,
-    "submittedBy": "alejandroupmh@gmail.com",
-    "searchName": "Butterfly Korean Bbq Sauce"
+      "zinc": 0,
+      "chromium": 0,
+      "iodine": 0
+    }
   },
   {
     "name": "Sugar Cookie",
