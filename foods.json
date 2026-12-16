@@ -21923,8 +21923,10 @@
     "submittedBy": "alejandroupmh@gmail.com"
   },
   {
-    "name": "Chromium Picolinate (200 mcg)",
-    "nameEs": "Picolinato de Cromo (200 mcg)",
+    "id": "8",
+    "submittedBy": "alejandroupmh@gmail.com",
+    "name": "Chromium Picolinate",
+    "nameEs": "Picolinato de Cromo",
     "brand": "Best Naturals",
     "barcode": "817716013541",
     "public": true,
@@ -21946,8 +21948,21 @@
     "carbs": 0,
     "fiber": 0,
     "netCarbs": 0,
-    "id": "8",
-    "submittedBy": "alejandroupmh@gmail.com"
+    "minerals": {
+      "calcium": 0,
+      "chromium": 200,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 0,
+      "selenium": 0,
+      "sodium": 0,
+      "zinc": 0
+    },
+    "legacyName": "Chromium Picolinate (200 mcg)"
   },
   {
     "name": "Digestive Enzymes",
