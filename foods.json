@@ -352,8 +352,10 @@
     "imageUrl": "https://www.themealdb.com/images/ingredients/Bacon.png"
   },
   {
-    "name": "Beef ( 90% Lean )",
-    "nameEs": "Res Molida ( 90% Magra )",
+    "id": "beef_9010_ground",
+    "submittedBy": null,
+    "name": "90% Lean Ground Beef",
+    "nameEs": "90% Carne Molida de Res",
     "brand": "",
     "barcode": "",
     "public": true,
@@ -387,6 +389,7 @@
       "b3": 5.1,
       "b5": 0.6,
       "b6": 0.4,
+      "b7": 0,
       "b12": 2.2,
       "folate": 6,
       "a": 4,
@@ -405,7 +408,9 @@
       "potassium": 321,
       "selenium": 16.6,
       "sodium": 66,
-      "zinc": 4.8
+      "zinc": 4.8,
+      "chromium": 0,
+      "iodine": 0
     },
     "other": {
       "alcohol": 0,
@@ -414,8 +419,7 @@
       "choline": 66.1,
       "water": 69.4
     },
-    "id": "beef_9010_ground",
-    "submittedBy": null
+    "legacyName": "Beef ( 90% Lean )"
   },
   {
     "name": "Beef ( 93% Lean )",
