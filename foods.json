@@ -27355,5 +27355,64 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "steamed_layer_cake_mxp78k3c"
+  },
+  {
+    "name": "88% Lean Ground Beef",
+    "nameEs": "88% Carne Molida de Res",
+    "brand": "",
+    "barcode": "",
+    "public": true,
+    "emoji": "🍽️",
+    "category": null,
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/88_lean_ground_beef_mxqjf5w2.jpg?v=mxqjf762",
+    "servingG": 100,
+    "servingLabel": "1 Serving · 100 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Serving",
+        "grams": 100
+      }
+    ],
+    "calories": 188,
+    "protein": 19.6,
+    "fat": 12.5,
+    "carbs": 0,
+    "fiber": 0,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 4.5,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 0,
+    "sugarsAdded": 0,
+    "minerals": {
+      "calcium": 0,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 2.4,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 0,
+      "selenium": 0,
+      "sodium": 67,
+      "zinc": 0
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 67,
+      "choline": 0,
+      "water": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "88_lean_ground_beef_mxqjf5w2"
   }
 ]
