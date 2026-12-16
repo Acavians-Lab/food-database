@@ -606,6 +606,7 @@
   {
     "id": "beef_8515_ground",
     "submittedBy": null,
+    "legacyName": "Beef (85% Lean)",
     "name": "85% Lean Ground Beef",
     "nameEs": "85% Carne Molida de Res",
     "brand": "",
@@ -613,7 +614,7 @@
     "public": true,
     "emoji": "🥩",
     "category": "Protein",
-    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/beef_8515_ground.jpg",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/beef_8515_ground.jpg?v=mxqjjivj",
     "servingG": 100,
     "servingLabel": "100 g",
     "servings": null,
@@ -670,8 +671,7 @@
       "cholesterol": 88,
       "choline": 85.5,
       "water": 59
-    },
-    "legacyName": "Beef (85% Lean)"
+    }
   },
   {
     "name": "Beef heart",
