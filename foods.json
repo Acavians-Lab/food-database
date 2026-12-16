@@ -422,8 +422,10 @@
     "legacyName": "Beef ( 90% Lean )"
   },
   {
-    "name": "Beef ( 93% Lean )",
-    "nameEs": "Res Molida ( 93% Magra )",
+    "id": "beef_937_ground",
+    "submittedBy": null,
+    "name": "93% Lean Ground Beef",
+    "nameEs": "93% Carne Molida de Res",
     "brand": "",
     "barcode": "",
     "public": true,
@@ -457,6 +459,7 @@
       "b3": 5.4,
       "b5": 0.6,
       "b6": 0.4,
+      "b7": 0,
       "b12": 2.5,
       "folate": 6,
       "a": 3,
@@ -475,7 +478,9 @@
       "potassium": 309,
       "selenium": 22,
       "sodium": 59,
-      "zinc": 6.8
+      "zinc": 6.8,
+      "chromium": 0,
+      "iodine": 0
     },
     "other": {
       "alcohol": 0,
@@ -484,8 +489,7 @@
       "choline": 87.4,
       "water": 63.3
     },
-    "id": "beef_937_ground",
-    "submittedBy": null
+    "legacyName": "Beef ( 93% Lean )"
   },
   {
     "id": "beef_955_ground",
