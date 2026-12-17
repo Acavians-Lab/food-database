@@ -27430,5 +27430,58 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "88_lean_ground_beef_mxqjf5w2"
+  },
+  {
+    "name": "Flamin' Hot Limon Crunchy",
+    "nameEs": "Limon Crujiente Picante",
+    "brand": "Cheetos",
+    "barcode": "028400769242",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/flamin_hot_limon_crunchy_mxqwcjuz.jpg?v=mxqwcl96",
+    "servingG": 28,
+    "servingLabel": "1 Serving · 28 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Serving",
+        "grams": 28
+      }
+    ],
+    "calories": 160,
+    "protein": 1,
+    "fat": 11,
+    "carbs": 15,
+    "fiber": 1,
+    "netCarbs": 14,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 1.5,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 0,
+    "sugarsAdded": 0,
+    "minerals": {
+      "calcium": 10,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0.6,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 100,
+      "selenium": 0,
+      "sodium": 200,
+      "zinc": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "flamin_hot_limon_crunchy_mxqwcjuz"
   }
 ]
