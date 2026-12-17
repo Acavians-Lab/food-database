@@ -2563,8 +2563,10 @@
     "legacyName": "Eggs (Whole)"
   },
   {
-    "name": "Eggs (Boiled)",
-    "nameEs": "Huevos (Cocidos)",
+    "id": "eggs_boiled",
+    "submittedBy": null,
+    "name": "Boiled Eggs",
+    "nameEs": "Huevos Hervido",
     "brand": "",
     "barcode": "",
     "public": false,
@@ -2619,6 +2621,7 @@
       "b3": 0,
       "b5": 0.7,
       "b6": 0.1,
+      "b7": 0,
       "b12": 0.6,
       "folate": 22,
       "a": 74.7,
@@ -2637,7 +2640,9 @@
       "potassium": 63,
       "selenium": 15.4,
       "sodium": 62,
-      "zinc": 0.5
+      "zinc": 0.5,
+      "chromium": 0,
+      "iodine": 0
     },
     "other": {
       "alcohol": 0,
@@ -2646,8 +2651,7 @@
       "choline": 146.9,
       "water": 37.3
     },
-    "id": "eggs_boiled",
-    "submittedBy": null
+    "legacyName": "Eggs (Boiled)"
   },
   {
     "name": "Elk",
