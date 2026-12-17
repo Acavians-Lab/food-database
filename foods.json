@@ -2448,8 +2448,10 @@
     "submittedBy": null
   },
   {
-    "name": "Eggs (Whites)",
-    "nameEs": "Huevos (Claras)",
+    "id": "eggs_whites",
+    "submittedBy": null,
+    "name": "Egg Whites",
+    "nameEs": "Claras de Huevo",
     "brand": "",
     "barcode": "",
     "public": false,
@@ -2465,8 +2467,7 @@
     "carbs": 1,
     "fiber": 0,
     "netCarbs": 1,
-    "id": "eggs_whites",
-    "submittedBy": null
+    "legacyName": "Eggs (Whites)"
   },
   {
     "name": "Egg",
