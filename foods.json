@@ -27494,5 +27494,58 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "flamin_hot_limon_crunchy_mxqwcjuz"
+  },
+  {
+    "name": "Topping & Cooking Sauce",
+    "nameEs": "Aderezo & Salsa para Cocinar",
+    "brand": "Cholula",
+    "barcode": "049733090742",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/topping_cooking_sauce_mxsf2xis.jpg?v=mxsf2yxs",
+    "servingG": 35,
+    "servingLabel": "0.25 Cup · 35 g",
+    "servings": [
+      {
+        "qty": 0.25,
+        "unitLabel": "Cup",
+        "grams": 35
+      }
+    ],
+    "calories": 35,
+    "protein": 1,
+    "fat": 0,
+    "carbs": 8,
+    "fiber": 1,
+    "netCarbs": 7,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 2,
+    "sugarsAdded": 0,
+    "minerals": {
+      "calcium": 0,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 0,
+      "selenium": 0,
+      "sodium": 490,
+      "zinc": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "topping_cooking_sauce_mxsf2xis"
   }
 ]
