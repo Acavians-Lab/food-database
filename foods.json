@@ -27611,5 +27611,58 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "topping_cooking_sauce_mxsf2xis"
+  },
+  {
+    "name": "Salted Peanuts",
+    "nameEs": "Cacahuetes Salados",
+    "brand": "Planters",
+    "barcode": "029000017931",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Fat",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/salted_peanuts_mxxn4ond.jpg?v=mxxn4pyk",
+    "servingG": 49,
+    "servingLabel": "1 Pack · 49 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Pack",
+        "grams": 49
+      }
+    ],
+    "calories": 290,
+    "protein": 13,
+    "fat": 25,
+    "carbs": 8,
+    "fiber": 4,
+    "netCarbs": 4,
+    "mono": 13,
+    "poly": 8,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 3.5,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 2,
+    "sugarsAdded": 0,
+    "minerals": {
+      "calcium": 50,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 2.3,
+      "magnesium": 0.1,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 360,
+      "selenium": 0,
+      "sodium": 180,
+      "zinc": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "salted_peanuts_mxxn4ond"
   }
 ]
