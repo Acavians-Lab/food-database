@@ -27664,5 +27664,65 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "salted_peanuts_mxxn4ond"
+  },
+  {
+    "name": "Soft Protein Bar Minty Chocolate",
+    "nameEs": "Barra de Proteína Suave de Chocolate con Menta",
+    "brand": "Barebells",
+    "barcode": "850064950809",
+    "public": true,
+    "emoji": "🍽️",
+    "category": null,
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/soft_protein_bar_minty_chocolate_mxz8m6de.jpg?v=mxz8m7tn",
+    "servingG": 55,
+    "servingLabel": "1 Bar · 55 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Bar",
+        "grams": 55
+      }
+    ],
+    "calories": 200,
+    "protein": 16,
+    "fat": 8,
+    "carbs": 23,
+    "fiber": 5,
+    "netCarbs": 18,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 4,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 2,
+    "sugarsAdded": 0,
+    "minerals": {
+      "calcium": 130,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0.9,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 130,
+      "selenium": 0,
+      "sodium": 180,
+      "zinc": 0
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 15,
+      "choline": 0,
+      "water": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "soft_protein_bar_minty_chocolate_mxz8m6de"
   }
 ]
