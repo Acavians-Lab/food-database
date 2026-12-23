@@ -27724,5 +27724,80 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "soft_protein_bar_minty_chocolate_mxz8m6de"
+  },
+  {
+    "name": "Strawberry Banana",
+    "nameEs": "Plátano con Fresas",
+    "brand": "Fairlife",
+    "barcode": "811620021982",
+    "public": true,
+    "emoji": "🍽️",
+    "category": null,
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/strawberry_banana_my0j5ykb.jpg?v=my0j5zq9",
+    "servingG": 414,
+    "servingLabel": "1 Bottle · 414 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Bottle",
+        "grams": 414
+      }
+    ],
+    "calories": 170,
+    "protein": 26,
+    "fat": 4.5,
+    "carbs": 7,
+    "fiber": 1,
+    "netCarbs": 6,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 3,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 6,
+    "sugarsAdded": 0,
+    "vitamins": {
+      "b1": 0,
+      "b2": 0,
+      "b3": 0,
+      "b5": 0,
+      "b6": 0,
+      "b7": 0,
+      "b12": 0,
+      "folate": 0,
+      "a": 240,
+      "c": 0,
+      "d": 5,
+      "e": 0,
+      "k": 0
+    },
+    "minerals": {
+      "calcium": 670,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 790,
+      "selenium": 0,
+      "sodium": 280,
+      "zinc": 0
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 30,
+      "choline": 0,
+      "water": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "strawberry_banana_my0j5ykb"
   }
 ]
