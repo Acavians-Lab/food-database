@@ -19765,31 +19765,6 @@
     "searchName": "In-N-Out Grilled Onions"
   },
   {
-    "id": "panda_chow_fun",
-    "name": "Chow Fun",
-    "nameEs": "Chow Fun",
-    "category": "Other",
-    "emoji": "🍜",
-    "servingLabel": "8.5 oz · 241g",
-    "servingG": 241,
-    "calories": 410,
-    "protein": 9,
-    "carbs": 73,
-    "fat": 9,
-    "fiber": 1,
-    "satFat": 1,
-    "sugars": 6,
-    "minerals": {
-      "sodium": 1110
-    },
-    "other": {
-      "cholesterol": 0
-    },
-    "legacyName": "Chow Fun By Panda Express",
-    "brand": "Panda Express",
-    "searchName": "Panda Express Chow Fun"
-  },
-  {
     "id": "panda_chow_mein",
     "name": "Chow Mein",
     "nameEs": "Chow Mein",
