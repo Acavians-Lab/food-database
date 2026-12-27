@@ -27868,5 +27868,57 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "hearty_grains_seeds_bread_my5hloex"
+  },
+  {
+    "name": "Hearty Grains & Seeds Bread",
+    "brand": "The Rustik Oven",
+    "barcode": "073132031136",
+    "public": true,
+    "emoji": "🍽️",
+    "category": null,
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/hearty_grains_seeds_bread_my5jlemp.jpg?v=my5jlfu5",
+    "servingG": 65,
+    "servingLabel": "1 Slice · 65 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Slice",
+        "grams": 65
+      }
+    ],
+    "calories": 180,
+    "protein": 7,
+    "fat": 3.5,
+    "carbs": 31,
+    "fiber": 4,
+    "netCarbs": 27,
+    "mono": 1,
+    "poly": 2,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 1,
+    "sugarsAdded": 0,
+    "minerals": {
+      "calcium": 60,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 2,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 120,
+      "selenium": 0,
+      "sodium": 290,
+      "zinc": 0
+    },
+    "submittedBy": "derxiong4755@gmail.com",
+    "id": "hearty_grains_seeds_bread_my5jlemp"
   }
 ]
