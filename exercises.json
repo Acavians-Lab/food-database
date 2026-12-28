@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-12-28",
   "exercises": [
     {
       "id": "ab-wheel.bodyweight.abs",
@@ -4252,6 +4252,20 @@
       "exerciseType": "Prehab",
       "prehab": true,
       "youtube": ""
+    },
+    {
+      "id": "back-extension.bodyweight.back",
+      "nameEn": "Back Extension",
+      "nameEs": "Hiperextensiones",
+      "equipment": "Bodyweight",
+      "muscleGroup": "Back",
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "exerciseType": "Compound Lower",
+      "youtube": "https://youtube.com/shorts/8rXdAAwm8Rs?is=Sly1UY5Mo0OQ_LY2",
+      "sfr": 0
     }
   ]
 }
