@@ -7672,19 +7672,93 @@
   },
   {
     "id": "zucchini",
+    "searchName": "Zucchini",
     "name": "Zucchini",
     "nameEs": "Calabacita",
-    "category": "Veggies",
+    "brand": "",
+    "barcode": "",
     "emoji": "🥒",
-    "servingLabel": "1 cup · 124 g",
-    "servingG": 124,
-    "calories": 25,
-    "protein": 2,
-    "carbs": 2,
-    "fat": 1,
-    "fiber": 0,
-    "searchName": "Zucchini",
-    "imageUrl": "https://www.themealdb.com/images/ingredients/Courgettes.png"
+    "category": "Veggies",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/zucchini.jpg?v=my7uu030",
+    "servingG": 100,
+    "servingLabel": "1 Serving · 100 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Serving",
+        "grams": 100
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Large",
+        "grams": 323
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Medium",
+        "grams": 196
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Small",
+        "grams": 118
+      }
+    ],
+    "calories": 17,
+    "protein": 1.2,
+    "fat": 0.3,
+    "carbs": 3.1,
+    "fiber": 1,
+    "netCarbs": 2.1,
+    "mono": 0,
+    "poly": 0.1,
+    "omega3": 0.1,
+    "omega3ALA": 0.1,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0.1,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 2.5,
+    "sugarsAdded": 0,
+    "vitamins": {
+      "b1": 0,
+      "b2": 0.1,
+      "b3": 0.5,
+      "b5": 0.2,
+      "b6": 0.2,
+      "b7": 0,
+      "b12": 0,
+      "folate": 24,
+      "a": 10,
+      "c": 17.9,
+      "d": 0,
+      "e": 0.1,
+      "k": 4.3
+    },
+    "minerals": {
+      "calcium": 16,
+      "chromium": 0.1,
+      "copper": 0.1,
+      "iodine": 0,
+      "iron": 0.4,
+      "magnesium": 18,
+      "manganese": 0.2,
+      "phosphorus": 38,
+      "potassium": 261,
+      "selenium": 0.2,
+      "sodium": 8,
+      "zinc": 0.3
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 0,
+      "choline": 9.5,
+      "water": 94.8
+    },
+    "submittedBy": null
   },
   {
     "id": "king_oyster_mushrooms",
