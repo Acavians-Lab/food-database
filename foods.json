@@ -28167,5 +28167,78 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "pho_broth_my9a08np"
+  },
+  {
+    "name": "Konjac Noodles",
+    "nameEs": "Fideos de Konjac",
+    "brand": "Matsuda",
+    "barcode": "726105331107",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/konjac_noodles_my9bh9e6.jpg?v=my9bhaqa",
+    "servingG": 100,
+    "servingLabel": "7 Piece · 100 g",
+    "servings": [
+      {
+        "qty": 7,
+        "unitLabel": "Piece",
+        "grams": 100
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Piece",
+        "grams": 14.28
+      }
+    ],
+    "calories": 20,
+    "protein": 1,
+    "fat": 0,
+    "carbs": 4,
+    "fiber": 3,
+    "netCarbs": 1,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 1,
+    "sugarsAdded": 0,
+    "vitamins": {
+      "b1": 0,
+      "b2": 0,
+      "b3": 0,
+      "b5": 0,
+      "b6": 0,
+      "b7": 0,
+      "b12": 0,
+      "folate": 0,
+      "a": 0,
+      "c": 9,
+      "d": 0,
+      "e": 0,
+      "k": 0
+    },
+    "minerals": {
+      "calcium": 52,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0.36,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 0,
+      "selenium": 0,
+      "sodium": 240,
+      "zinc": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "konjac_noodles_my9bh9e6"
   }
 ]
