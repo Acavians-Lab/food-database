@@ -28106,5 +28106,66 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "sriracha_hot_chili_sauce_my7vebod"
+  },
+  {
+    "name": "Pho Broth",
+    "nameEs": "Caldo de Pho",
+    "brand": "Kirkland",
+    "barcode": "196633809162",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/pho_broth_my9a08np.jpg?v=my9a09yr",
+    "servingG": 240,
+    "servingLabel": "1 cup · 240 g",
+    "wUnit": "ml",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "cup",
+        "grams": 240,
+        "wUnit": "ml"
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Cup",
+        "grams": 240,
+        "wUnit": "ml"
+      }
+    ],
+    "calories": 45,
+    "protein": 7,
+    "fat": 0,
+    "carbs": 4,
+    "fiber": 0,
+    "netCarbs": 4,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 3,
+    "sugarsAdded": 3,
+    "minerals": {
+      "calcium": 10,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0.1,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 40,
+      "selenium": 0,
+      "sodium": 1250,
+      "zinc": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "pho_broth_my9a08np"
   }
 ]
