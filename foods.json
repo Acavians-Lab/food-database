@@ -28108,10 +28108,12 @@
     "id": "sriracha_hot_chili_sauce_my7vebod"
   },
   {
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "pho_broth_my9a08np",
     "name": "Pho Broth",
     "nameEs": "Caldo de Pho",
     "brand": "Kirkland",
-    "barcode": "196633809162",
+    "barcode": "196633809094",
     "public": true,
     "emoji": "🍽️",
     "category": "Carbs",
@@ -28164,9 +28166,7 @@
       "selenium": 0,
       "sodium": 1250,
       "zinc": 0
-    },
-    "submittedBy": "alejandroupmh@gmail.com",
-    "id": "pho_broth_my9a08np"
+    }
   },
   {
     "name": "Konjac Noodles",
