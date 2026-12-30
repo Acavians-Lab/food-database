@@ -28240,5 +28240,95 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "konjac_noodles_my9bh9e6"
+  },
+  {
+    "name": "Honey Citrus Mint Tea - Medicine Ball",
+    "nameEs": "Té de Miel, Cítricos y Menta - Bola Medicinal",
+    "brand": "Starbucks",
+    "barcode": "",
+    "public": true,
+    "emoji": "🍽️",
+    "category": null,
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/honey_citrus_mint_tea_medicine_ball_myagjkuq.jpg?v=myagjmcn",
+    "servingG": 236.6,
+    "servingLabel": "1 Short · 236.6 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Short",
+        "grams": 236.6
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Tall",
+        "grams": 354.9
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Grande",
+        "grams": 473.2
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Venti",
+        "grams": 591.5
+      }
+    ],
+    "calories": 70,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 16,
+    "fiber": 0,
+    "netCarbs": 16,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 15,
+    "sugarsAdded": 15,
+    "vitamins": {
+      "b1": 0,
+      "b2": 0,
+      "b3": 0,
+      "b5": 0,
+      "b6": 0,
+      "b7": 0,
+      "b12": 0,
+      "folate": 0,
+      "a": 0,
+      "c": 5,
+      "d": 0,
+      "e": 0,
+      "k": 0
+    },
+    "minerals": {
+      "calcium": 10,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 0,
+      "selenium": 0,
+      "sodium": 5,
+      "zinc": 0
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 16,
+      "cholesterol": 0,
+      "choline": 0,
+      "water": 220
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "honey_citrus_mint_tea_medicine_ball_myagjkuq"
   }
 ]
