@@ -7468,7 +7468,8 @@
   {
     "id": "thai_chilies",
     "searchName": "Thai chilies",
-    "name": "Thai chilies",
+    "submittedBy": null,
+    "name": "Thai Chilies",
     "nameEs": "Chiles Tailandeses",
     "brand": "",
     "barcode": "",
@@ -7476,12 +7477,12 @@
     "category": "Veggies",
     "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/thai_chilies.jpg?v=myax4j6e",
     "servingG": 100,
-    "servingLabel": "100 g",
+    "servingLabel": "2 Peppers · 100 g",
     "servings": [
       {
         "qty": 2,
         "unitLabel": "Peppers",
-        "grams": 6
+        "grams": 100
       }
     ],
     "calories": 40,
@@ -7519,7 +7520,7 @@
       "sodium": 0,
       "zinc": 0
     },
-    "submittedBy": null
+    "legacyName": "Thai chilies"
   },
   {
     "id": "tomatillos",
