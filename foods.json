@@ -11392,22 +11392,6 @@
     "imageUrl": "https://www.themealdb.com/images/ingredients/Sweet%20Potatoes.png"
   },
   {
-    "id": "sweet_chili_sauce",
-    "name": "Sweet chili sauce",
-    "nameEs": "Salsa Agridulce de Chile",
-    "category": "Carbs",
-    "emoji": "🌶️",
-    "servingLabel": "100 g",
-    "servingG": 100,
-    "calories": 176,
-    "protein": 0,
-    "carbs": 44,
-    "fat": 0,
-    "fiber": 0,
-    "searchName": "Sweet chili sauce",
-    "imageUrl": "https://www.themealdb.com/images/ingredients/Sweet%20Chilli%20Sauce.png"
-  },
-  {
     "id": "tamarind",
     "name": "Tamarind",
     "nameEs": "Tamarindo",
