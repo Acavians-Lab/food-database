@@ -10112,19 +10112,93 @@
   },
   {
     "id": "oranges",
+    "searchName": "Oranges",
     "name": "Oranges",
     "nameEs": "Naranjas",
-    "category": "Carbs",
+    "brand": "",
+    "barcode": "",
     "emoji": "🍊",
-    "servingLabel": "100 g",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/oranges.jpg?v=myb6jz7r",
     "servingG": 100,
-    "calories": 40,
-    "protein": 1,
-    "carbs": 9,
-    "fat": 0,
-    "fiber": 0,
-    "searchName": "Oranges",
-    "imageUrl": "https://www.themealdb.com/images/ingredients/Oranges.png"
+    "servingLabel": "100 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Small",
+        "grams": 96
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Medium",
+        "grams": 131
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Large",
+        "grams": 184
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Cup",
+        "grams": 180
+      }
+    ],
+    "calories": 47,
+    "protein": 0.94,
+    "fat": 0.12,
+    "carbs": 11.75,
+    "fiber": 2.4,
+    "netCarbs": 9.35,
+    "mono": 0.023,
+    "poly": 0.025,
+    "omega3": 0,
+    "omega3ALA": 0.007,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0.018,
+    "satFat": 0.015,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 9.3,
+    "sugarsAdded": 0,
+    "vitamins": {
+      "b1": 0.09,
+      "b2": 0.04,
+      "b3": 0.28,
+      "b5": 0.25,
+      "b6": 0.06,
+      "b7": 0,
+      "b12": 0,
+      "folate": 30,
+      "a": 11,
+      "c": 53.2,
+      "d": 0,
+      "e": 0.18,
+      "k": 0
+    },
+    "minerals": {
+      "calcium": 40,
+      "chromium": 0,
+      "copper": 0.045,
+      "iodine": 0.2,
+      "iron": 0.1,
+      "magnesium": 10,
+      "manganese": 0.025,
+      "phosphorus": 14,
+      "potassium": 181,
+      "selenium": 0.5,
+      "sodium": 0,
+      "zinc": 0.07
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 0,
+      "choline": 8.4,
+      "water": 86.75
+    },
+    "submittedBy": null
   },
   {
     "id": "panko",
