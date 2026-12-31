@@ -13522,7 +13522,8 @@
   {
     "id": "chili_powder",
     "searchName": "Chili powder",
-    "name": "Chili powder",
+    "submittedBy": null,
+    "name": "Chili Powder",
     "nameEs": "Chile en Polvo",
     "brand": "",
     "barcode": "",
@@ -13531,14 +13532,61 @@
     "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/chili_powder.jpg?v=myaxidfg",
     "servingG": 100,
     "servingLabel": "100 g",
-    "servings": null,
-    "calories": 238,
-    "protein": 13,
-    "fat": 14,
-    "carbs": 15,
-    "fiber": 0,
-    "netCarbs": 15,
-    "submittedBy": null
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Tsp",
+        "grams": 2.7
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Tbsp",
+        "grams": 8
+      }
+    ],
+    "calories": 282,
+    "protein": 13.5,
+    "fat": 14.3,
+    "carbs": 49.7,
+    "fiber": 35,
+    "netCarbs": 14.7,
+    "vitamins": {
+      "b1": 0.25,
+      "b2": 0.94,
+      "b3": 11.6,
+      "b5": 0.89,
+      "b6": 2.1,
+      "b7": 0,
+      "b12": 0,
+      "folate": 28,
+      "a": 1483,
+      "c": 0.7,
+      "d": 0,
+      "e": 38.1,
+      "k": 105.7
+    },
+    "minerals": {
+      "calcium": 330,
+      "chromium": 0,
+      "copper": 1,
+      "iodine": 0,
+      "iron": 17.3,
+      "magnesium": 149,
+      "manganese": 1.7,
+      "phosphorus": 300,
+      "potassium": 1950,
+      "selenium": 20.4,
+      "sodium": 2867,
+      "zinc": 4.3
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 0,
+      "choline": 66.8,
+      "water": 0
+    },
+    "legacyName": "Chili powder"
   },
   {
     "id": "cinnamon_ground",
