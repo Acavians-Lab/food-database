@@ -11487,19 +11487,93 @@
   },
   {
     "id": "sweet_potatoes",
+    "searchName": "Sweet Potatoes",
     "name": "Sweet Potatoes",
     "nameEs": "Camotes",
-    "category": "Carbs",
+    "brand": "",
+    "barcode": "",
     "emoji": "🍠",
-    "servingLabel": "100 g",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/sweet_potatoes.jpg?v=mycfoy90",
     "servingG": 100,
-    "calories": 76,
-    "protein": 2,
-    "carbs": 17,
-    "fat": 0,
-    "fiber": 0,
-    "searchName": "Sweet Potatoes",
-    "imageUrl": "https://www.themealdb.com/images/ingredients/Sweet%20Potatoes.png"
+    "servingLabel": "100 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Small",
+        "grams": 60
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Medium",
+        "grams": 130
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Large",
+        "grams": 180
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Cup",
+        "grams": 133
+      }
+    ],
+    "calories": 86,
+    "protein": 1.6,
+    "fat": 0.1,
+    "carbs": 20.1,
+    "fiber": 3,
+    "netCarbs": 17.1,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0.1,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 12.7,
+    "sugars": 4.2,
+    "sugarsAdded": 0,
+    "vitamins": {
+      "b1": 0.1,
+      "b2": 0.1,
+      "b3": 0.6,
+      "b5": 0.8,
+      "b6": 0.2,
+      "b7": 0,
+      "b12": 0,
+      "folate": 11,
+      "a": 709,
+      "c": 2.4,
+      "d": 0,
+      "e": 0.3,
+      "k": 1.8
+    },
+    "minerals": {
+      "calcium": 30,
+      "chromium": 0,
+      "copper": 0.2,
+      "iodine": 0,
+      "iron": 0.6,
+      "magnesium": 25,
+      "manganese": 0.3,
+      "phosphorus": 47,
+      "potassium": 337,
+      "selenium": 0.6,
+      "sodium": 55,
+      "zinc": 0.3
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 0,
+      "choline": 12.3,
+      "water": 77.3
+    },
+    "submittedBy": null
   },
   {
     "id": "tamarind",
