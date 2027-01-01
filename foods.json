@@ -28567,5 +28567,73 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "honey_citrus_mint_tea_medicine_ball_myagjkuq"
+  },
+  {
+    "name": "Classic Dark Roast Instant Coffee",
+    "nameEs": "Café Instantáneo Tueste Oscuro",
+    "brand": "Nescafé",
+    "barcode": "028000462987",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Condiments, Seasonings & Spices",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/classic_dark_roast_instant_coffee_myc8p8zd.jpg?v=myc8pa3b",
+    "servingG": 2,
+    "servingLabel": "1 Tsp · 2 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Tsp",
+        "grams": 2
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Tbsp",
+        "grams": 6
+      }
+    ],
+    "calories": 7,
+    "protein": 0.24,
+    "fat": 0.01,
+    "carbs": 1.51,
+    "fiber": 0,
+    "netCarbs": 1.51,
+    "vitamins": {
+      "b1": 0,
+      "b2": 0,
+      "b3": 0.56,
+      "b5": 0.01,
+      "b6": 0,
+      "b7": 0,
+      "b12": 0,
+      "folate": 0,
+      "a": 0,
+      "c": 0,
+      "d": 0,
+      "e": 0,
+      "k": 0
+    },
+    "minerals": {
+      "calcium": 2.8,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0.09,
+      "magnesium": 6.5,
+      "manganese": 0.02,
+      "phosphorus": 6.1,
+      "potassium": 70.7,
+      "selenium": 0.27,
+      "sodium": 0.7,
+      "zinc": 0.01
+    },
+    "other": {
+      "alcohol": 0,
+      "caffeine": 61,
+      "cholesterol": 0,
+      "choline": 2,
+      "water": 0.06
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "classic_dark_roast_instant_coffee_myc8p8zd"
   }
 ]
