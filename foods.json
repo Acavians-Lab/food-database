@@ -28635,5 +28635,60 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "classic_dark_roast_instant_coffee_myc8p8zd"
+  },
+  {
+    "name": "Splenda",
+    "nameEs": "Splenda",
+    "brand": "Splenda",
+    "barcode": "72277620002",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Condiments, Seasonings & Spices",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/splenda_myc8u92j.jpg?v=myc8ua5c",
+    "servingG": 1,
+    "servingLabel": "1 Packet · 1 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Packet",
+        "grams": 1
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Tsp",
+        "grams": 0.5
+      },
+      {
+        "qty": 1,
+        "unitLabel": "Tbsp",
+        "grams": 1.5
+      }
+    ],
+    "calories": 3,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0.9,
+    "fiber": 0,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 0.8,
+    "sugarsAdded": 0,
+    "other": {
+      "alcohol": 0,
+      "caffeine": 0,
+      "cholesterol": 0,
+      "choline": 0,
+      "water": 0.09
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "splenda_myc8u92j"
   }
 ]
