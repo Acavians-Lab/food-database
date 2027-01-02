@@ -28764,5 +28764,58 @@
     },
     "submittedBy": "alejandroupmh@gmail.com",
     "id": "splenda_myc8u92j"
+  },
+  {
+    "name": "Caramel Rice Cakes",
+    "nameEs": "Rice Cakes de Caramelo",
+    "brand": "Quaker",
+    "barcode": "030000169100",
+    "public": true,
+    "emoji": "🍽️",
+    "category": "Carbs",
+    "photoUrl": "https://raw.githubusercontent.com/Acavians-Lab/food-database/main/photos/caramel_rice_cakes_mydx3j09.jpg?v=mydx3k21",
+    "servingG": 13,
+    "servingLabel": "1 Cake · 13 g",
+    "servings": [
+      {
+        "qty": 1,
+        "unitLabel": "Cake",
+        "grams": 13
+      }
+    ],
+    "calories": 50,
+    "protein": 1,
+    "fat": 0,
+    "carbs": 11,
+    "fiber": 0,
+    "netCarbs": 11,
+    "mono": 0,
+    "poly": 0,
+    "omega3": 0,
+    "omega3ALA": 0,
+    "omega3DHA": 0,
+    "omega3EPA": 0,
+    "omega6": 0,
+    "satFat": 0,
+    "transFat": 0,
+    "starch": 0,
+    "sugars": 3,
+    "sugarsAdded": 3,
+    "minerals": {
+      "calcium": 0,
+      "chromium": 0,
+      "copper": 0,
+      "iodine": 0,
+      "iron": 0.1,
+      "magnesium": 0,
+      "manganese": 0,
+      "phosphorus": 0,
+      "potassium": 20,
+      "selenium": 0,
+      "sodium": 25,
+      "zinc": 0
+    },
+    "submittedBy": "alejandroupmh@gmail.com",
+    "id": "caramel_rice_cakes_mydx3j09"
   }
 ]
